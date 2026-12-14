@@ -1,12 +1,12 @@
 # Alex Bouchard
 
-### AI Architect & Systems Builder · Founder @ MidnightDev, AsideBot, YapWord
+### AI Architect & Systems Builder · Founder @ MidnightDev | AsideBot | YapWord
 
 [**MidnightDev**](https://midnightdev.dev) · [**Interactive case file**](https://midnightdev.dev/alex-bouchard) · [**Services**](https://midnightdev.dev/services)
 
 > **Generate boldly. Validate cheaply. Kill ruthlessly. Scale what survives.**
 
-I build AI products—and the systems that get them discovered, measured, used, and monetized.
+I build AI products & the systems that get them discovered, measured, used, and monetized.
 
 As founder and solo builder at **[MidnightDev](https://midnightdev.dev)**, I am the sole human accountable for every function and every production decision: product thesis, business model, brand, UX, AI behavior, full-stack engineering, testing, security, deployment, web and iOS release, growth, analytics, and ongoing operations.
 
