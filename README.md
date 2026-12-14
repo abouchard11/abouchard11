@@ -1,6 +1,6 @@
 # Alex Bouchard
 
-### Forward-Deployed AI Lead · Founder @ MidnightDev
+### AI Architect & Systems Builder · Founder @ MidnightDev, AsideBot, YapWord
 
 [**MidnightDev**](https://midnightdev.dev) · [**Interactive case file**](https://midnightdev.dev/alex-bouchard) · [**Services**](https://midnightdev.dev/services)
 
