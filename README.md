@@ -29,15 +29,11 @@ My specialty is the difficult seam where probabilistic models meet reliable soft
 ## Product, growth, and analytics systems
 
 - **PostHog across five project spaces** — production event design, activation funnels, weekly retention, sharing and referral loops, paywall measurement, session replay, rage-click diagnosis, fallback health, and release telemetry.
-- **Owned organic-search portfolio** — first-party Search Console snapshots include [BuyLandFL](https://buylandfl.com) at 51,804 impressions / 198 clicks over 92 days, [Methylene Blue Ultra](https://methylblueultra.com) at 7,746 / 100 over 28 days, and [Jones Act Calculator](https://www.jonesactcalculator.com) at 2,700 / 23 over 28 days—all organic, with no paid acquisition.
-- **Operated AI distribution** — [@YapoleonGreater on X](https://x.com/YapoleonGreater), where the model drafts in character while owner-defined rules retain publishing authority and escalation control.
-- **[HTX Foundation Fix](https://htxfoundationfix.com)** — concept-to-live specialized business scaffold built in two days: acquisition site, diagnostic and risk-report concept, local SEO/GEO, intake, admin operations, financing/SMS architecture, and neighborhood targeting. A venture prototype—not claimed contractor operating history.
 
 ## Featured engineering evidence
 
 - **[That’s My Best: Model-Proposed Answer Keys Under Machine-Checkable Invariants](https://github.com/abouchard11/thats-my-best-engineering-case-study)** — executable, sanitized reference model for answer-free player payloads, reveal only after a valid pick, immutable sealed state, and deterministic group reveal.
 - **[Yapoleon’s Court](https://github.com/abouchard11/yapoleons-court)** — bounded character generation with prompt-injection isolation, safety filters, fallbacks, spend controls, and server-owned scoring.
-- **[AI Boardroom Forecast Audit](https://github.com/abouchard11/ai-boardroom-forecast-audit)** — reproducible case study showing how six synthetic decision lenses cut a roughly $65.9M forecast, followed by a source-of-truth audit that found a second $3.397M definition gap.
 - **[gemini-reliability-proxy](https://github.com/abouchard11/gemini-reliability-proxy)** — model fallback, 429/5xx-aware routing, attempt and chain budgets, output-budget protection, and spend limits.
 - **[llm-safety-gate](https://github.com/abouchard11/llm-safety-gate)** — fail-closed, classifier-agnostic content-safety state machine with quorum voting, refusal/noise separation, and per-item degradation.
 - **[graphiti-neo4j-ops](https://github.com/abouchard11/graphiti-neo4j-ops)** — production-minded Graphiti/Neo4j operations with health-driven recovery, safe Community Edition backups, and local-only networking.
@@ -72,7 +68,6 @@ The same rule at every layer: the model drafts and verifies; it never owns an ir
 ## Selected commercial systems
 
 - **[Jones Act Calculator](https://www.jonesactcalculator.com)** — interactive, search-oriented maritime compensation resource with public methodology and explicit legal disclaimers.
-- **[HTX Work Injury](https://htxworkinjury.com)** — guided workplace-injury information system combining qualification logic, calculators, public safety data, and explicit legal disclaimers.
 
 ## Commercial judgment
 
@@ -84,6 +79,6 @@ Before software, I specialized in repositioning Class C shopping centers and con
 
 ## Work with me
 
-MidnightDev takes a limited number of product diagnostics, proof-of-value builds, embedded engagements, and strategic partnerships. I am also open to unusually strong forward-deployed AI leadership, AI-native founder-operator, and special-projects roles.
+MidnightDev takes a limited number of product diagnostics, proof-of-value builds, embedded engagements, special-projects roles, and strategic partnerships.
 
-[**midnightdev.dev**](https://midnightdev.dev) · **alex@midnightdev.dev** · Houston, Texas · U.S.–Canadian dual citizen · Willing to relocate
+[**midnightdev.dev**](https://midnightdev.dev) · **alex@midnightdev.dev** · Houston, Texas · U.S.–Canadian dual citizen
